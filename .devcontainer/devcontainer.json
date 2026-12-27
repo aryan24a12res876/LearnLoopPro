@@ -1,0 +1,10 @@
+{
+  "name": "LearnLoop Pro",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [8082],
+  "portsAttributes": {"8082":{"label":"LearnLoop Pro","onAutoForward":"notify"}},
+  "postStartCommand": "bash start.sh"
+}
